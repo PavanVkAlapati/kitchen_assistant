@@ -1,0 +1,14 @@
+# Core ADK (Agent Development Kit)
+google-adk
+
+# Lite LLM wrapper used by ADK
+litellm
+
+# MCP server + protocol
+mcp
+
+# Data handling
+pandas
+
+# Environment variables
+python-dotenv
